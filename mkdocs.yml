@@ -1,0 +1,38 @@
+site_name: Bases de Datos - Tema 4
+site_url: https://BDPuebla.github.io/tema4
+theme:
+  name: material
+  palette:
+    primary: green
+    accent: light green
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.footer
+extra_css:
+  - css/styles.css
+nav:
+  - Home: index.md
+  - Introducción: introduccion.md
+  - El lenguaje DML:
+    - Introducción: dml/introduccion.md
+    - Consultas: dml/consultas.md
+  - Consultas Select:
+    - Sintaxis: consultas_select/sintaxis.md
+    - Proyecciones: consultas_select/proyecciones.md
+    - From: consultas_select/from.md
+    - Where: consultas_select/where.md
+  - Funciones avanzadas: funciones_avanzadas/funciones_avanzadas.md
+  - Ordenación: 
+    - Sintaxis: ordenacion/sintaxis.md
+    - Ordenación ascendente y descendente: ordenacion/ordenacion_asc_desc.md
+  - Agrupación y Subconsultas:
+    - Agrupación: consultas_select/agrupacion.md
+    - Subconsultas: consultas_select/subconsultas.md
+  - Referencias: referencias.md
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+copyright: Copyright &copy; 2026 Víctor Suárez. IES La Puebla de Vicar.  
