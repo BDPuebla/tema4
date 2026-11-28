@@ -2,10 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://BDPuebla.github.io/tema4/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-11-28</lastmod>
     </url>
     <url>
          <loc>https://BDPuebla.github.io/tema4/introduccion/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/referencias/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/consultas_select/from/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/consultas_select/join/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/consultas_select/proyecciones/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/consultas_select/sintaxis/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/consultas_select/where/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/dml/consultas/</loc>
+         <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+         <loc>https://BDPuebla.github.io/tema4/dml/introduccion/</loc>
+         <lastmod>2026-11-28</lastmod>
     </url>
 </urlset>
